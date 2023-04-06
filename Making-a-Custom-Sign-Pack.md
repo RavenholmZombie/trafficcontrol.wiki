@@ -35,3 +35,9 @@ An example Sign Pack would be laid out like this:
     ├── misc
     └── signs.json
 ```
+
+### Making Your Sign Textures
+
+Using any image editing software (Photoshop, GIMP, Paint.NET, or even Windows Paint), create your sign textures and save them as .PNG files to the folders inside of your working directory based on their overall shape (square signs go in the `square` folder, etc), or put them into a `custom` folder for a custom shape.
+
+**Minecraft's symmetrical texture resolution rule applies, so ensure your textures have a symmetrical resolution (16x16, 32x32, etc)!**
