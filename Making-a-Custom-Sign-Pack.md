@@ -23,6 +23,7 @@ Make a working folder somewhere on your computer. Inside this folder, make a fol
 * `rectangle`
 * `square`
 * `triangle`
+* `custom`
 
 An example Sign Pack would be laid out like this:
 
