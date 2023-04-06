@@ -97,7 +97,7 @@ For the sake of ease, we'll explain how the `signs.json` file works in parts.
 ```
 * `id` is the UUID for this particular Sign. Again, use a randomly generated UUID for this.
 * `name` is the name of your sign. This is what will be presented in-game.
-* `type` refers to the shape of this sign. See above for available shapes.
+* `type` refers to the shape of this sign. [See above for available shapes.](https://github.com/RavenholmZombie/trafficcontrol/wiki/Making-a-Custom-Sign-Pack#phase-one---file-structure).
 * `front` refers to the texture name for this sign.
 * `textlines` is a function that handles how custom text will be rendered on this sign in-game.
 
