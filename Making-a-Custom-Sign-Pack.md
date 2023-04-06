@@ -49,3 +49,125 @@ Using any image editing software (Photoshop, GIMP, Paint.NET, or even Windows Pa
 While it may seem complicated at first, creating your first `signs.json` file is actually pretty straightforward!
 
 You can download an example `signs.json` file from Pastebin [here](https://pastebin.com/raw/eWpVftkt).
+
+For the sake of ease, we'll explain how the `signs.json` file works in parts.
+
+**Part 1 - Introduction and Definitions**
+```
+	"name": "My Custom Sign Pack",
+	"author": "RavenholmZombie",
+	"pack_id": "a7823a4d-6634-47c8-bdb5-5f39acb52a87",
+	"types": 
+	{
+		"custom": "Custom Type"
+	},
+```
+* `name` is what your Sign Pack will be called. This variable will be shown in-game.
+* `author` is pretty self-explanatory.
+* `pack_id` is a randomly generated UUID. You can use the UUID generator we linked above to create a UUID.
+   * NOTE: It is recommended that `pack_id` be given a new UUID for each update you make to your Sign Pack.
+* `types` is a list of custom sign types you want your pack to use.
+
+**Part 2 - Defining your Signs**
+```
+	"signs": 
+	[
+		{
+			"id": "0322a20d-b2df-45d3-b43a-c753273aa8ab",
+			"name": "WI Sign",
+			"type": "custom",
+			"front": "Pixel Wisconsin Route Shield.png",
+			"textlines":
+			[
+				{
+					"label": "Route Number",
+					"x": 8,
+					"y": 8,
+					"width": 15.5,
+					"maxlength": 3,
+					"xscale": 10,
+					"yscale": 10,
+					"halign": "center",
+					"valign": "center",
+					"color": 0
+				}
+			]
+		},
+
+```
+* `id` is the UUID for this particular Sign. Again, use a randomly generated UUID for this.
+* `name` is the name of your sign. This is what will be presented in-game.
+* `type` refers to the shape of this sign. See above for available shapes.
+* `front` refers to the texture name for this sign.
+* `textlines` is a function that handles how custom text will be rendered on this sign in-game.
+
+**Each custom sign in your pack will need to have its own dedicated block in `signs.json`**
+
+**An example signs.json file**
+```
+{
+	"name": "My Custom Sign Pack",
+	"author": "CSX8600",
+	"pack_id": "a7823a4d-6634-47c8-bdb5-5f39acb52a87",
+	"types": 
+	{
+		"custom": "Custom Type"
+	},
+	"signs": 
+	[
+		{
+			"id": "0322a20d-b2df-45d3-b43a-c753273aa8ab",
+			"name": "WI Sign",
+			"type": "custom",
+			"front": "Pixel Wisconsin Route Shield.png",
+			"textlines":
+			[
+				{
+					"label": "Route Number",
+					"x": 8,
+					"y": 8,
+					"width": 15.5,
+					"maxlength": 3,
+					"xscale": 10,
+					"yscale": 10,
+					"halign": "center",
+					"valign": "center",
+					"color": 0
+				}
+			]
+		},
+		{
+			"id": "0322a20d-b2df-45d3-b43a-c753273aa8ac",
+			"name": "TX Sign",
+			"type": "custom",
+			"front": "texas shield.png",
+			"textlines":
+			[
+				{
+					"label": "Route Number",
+					"x": 8,
+					"y": 6,
+					"width": 12.5,
+					"maxlength": 20,
+					"xscale": 6,
+					"yscale": 6,
+					"halign": "center",
+					"valign": "center",
+					"color": 0
+				},
+				{
+					"label": "Test",
+					"x": 15,
+					"y": 15,
+					"width": 16,
+					"maxlength": 20,
+					"halign": "right",
+					"valign": "right",
+					"color": 16711680
+				}
+			]
+		}
+	]
+}
+
+```
