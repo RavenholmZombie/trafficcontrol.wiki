@@ -171,3 +171,11 @@ For the sake of ease, we'll explain how the `signs.json` file works in parts.
 }
 
 ```
+
+***
+## Phase 3 - Loading and Testing
+Once you've gotten your .zip file created, it is now time to test it! To load your Sign Pack into Minecraft, you will need to place it in the `sign_packs` folder, which can be found in your `.minecraft` folder. If `sign_packs` is missing, create it.
+
+Then you load up the game and, once in a world, place down a Sign block and begin looking through it for your custom signs. If they show up, then congratulations!
+
+**TIP:** You can hot reload all Sign Packs without having to restart Minecraft by pressing `F3 + ]`
