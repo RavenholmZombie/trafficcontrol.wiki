@@ -64,7 +64,7 @@ For the sake of ease, we'll explain how the `signs.json` file works in parts.
 ```
 * `name` is what your Sign Pack will be called. This variable will be shown in-game.
 * `author` is pretty self-explanatory.
-* `pack_id` is a randomly generated UUID. You can use the UUID generator we linked above to create a UUID.
+* `pack_id` is a randomly generated UUID. You can use the UUID generator [we linked above](https://github.com/RavenholmZombie/trafficcontrol/wiki/Making-a-Custom-Sign-Pack#introduction) to create a UUID.
    * NOTE: It is recommended that `pack_id` be given a new UUID for each update you make to your Sign Pack.
 * `types` is a list of custom sign types you want your pack to use.
 
