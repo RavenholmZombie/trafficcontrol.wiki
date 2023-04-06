@@ -6,4 +6,4 @@
 ***
 **Links**
 
-[Making a custom Sign Pack](google.com)
+[Making a custom Sign Pack](https://github.com/RavenholmZombie/trafficcontrol/wiki/Making-a-Custom-Sign-Pack)
