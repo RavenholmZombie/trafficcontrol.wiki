@@ -14,7 +14,7 @@ Starting with version 1.0.0, Traffic Control supports custom Sign Packs. Making 
 ## Phase One - File Structure
 To get started, you will need to make a .ZIP folder for your Sign Pack's files to reside inside.
 
-Make a working folder somewhere on your computer. Inside this folder, make a folder for each shape of sign you want to add.
+Make a working folder somewhere on your computer. Inside this folder, make a folder for each shape of sign you want to add. Also make an empty `signs.json` file. It'll be necessary for Phase Two.
 
 **Available Types:**
 * `circle`
