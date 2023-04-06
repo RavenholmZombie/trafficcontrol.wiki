@@ -10,6 +10,8 @@ Starting with version 1.0.0, Traffic Control supports custom Sign Packs. Making 
 * A JSON Validator. We recommend [JSON Lint](https://jsonlint.com/)
 * A UUID Generator. We recommend [UUID Generator](https://www.uuidgenerator.net/)
 
+If you feel like this may be too much, we have an example Sign Pack available for download [here.](https://github.com/RavenholmZombie/trafficcontrol/releases/tag/ESP)
+
 ***
 ## Phase One - File Structure
 To get started, you will need to make a .ZIP folder for your Sign Pack's files to reside inside.
