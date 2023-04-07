@@ -122,7 +122,25 @@ This is a key/value list of properties where the key is the type used in your si
 | `halfHeight` | No   | boolean   | `false`       | If true, only renders the lower half of the pole for the sign |
 | `textLines` | No    | array of object (see below) | *None* | Defines where editable text fields are on the sign for players |
 
+**`textLines` Object Information**
+
+Text Lines are based on the concept that the sign is broken into a 16x16 grid. You can place text on this grid using (x,y) coordinates. There are also many other options you can utilize - see the table below.
+
+| Property | Required | Data Type | Default Value | Notes |
+| -------- | :------: | --------- | ------------- | ----- |
+| `label`  | Yes      | string    |               | This text will display above the text field to tell the user what the purpose of the text field is |
+| `x`      | Yes      | double    |               | The "x" coordinate of the sign to display your text |
+| `y`      | Yes      | double    |               | The "y" coordinate of the sign to display your text |
+| `width`  | Yes      | double    |               | Determines the width of the text area on the sign |
+| `color`  | Yes      | int       |               | The color of the text on the sign. To get the int color, convert hex to int. <br /> Example: 0xFF0000 (red) = 16711680 |
+| `maxlength` | No    | int       | -1 (no max length) | Determines the maximum amount of characters for this text line |
+| `xScale` | No       | double    | 1             | How to scale the text on the x-axis. 1 is no scaling, < 1 is scale in, > 1 is scale out. |
+| `yScale` | No       | double    | 1             | How to scale the text on the y-axis. 1 is no scaling, < 1 is scale in, > 1 is scale out. |
+| `halign` | No       | string    | `left`        | Horizontal text alignment. Options are: `left`, `center`, `right` |
+| `valign` | No       | string    | `top`         | Vertical text alignment. Options are: `top`, `center`, `bottom` |
+
 **Each custom sign in your pack will need to have its own dedicated block in `signs.json`**
+
 
 **An example signs.json file**
 ```
@@ -195,8 +213,8 @@ This is a key/value list of properties where the key is the type used in your si
 
 ***
 ## Phase 3 - Loading and Testing
-Once you've gotten your .zip file created, it is now time to test it! To load your Sign Pack into Minecraft, you will need to place it in the `sign_packs` folder, which can be found in your `.minecraft` folder. If `sign_packs` is missing, create it.
+Once you've gotten your .zip file created, it is now time to test it! To load your Sign Pack into Minecraft, you will need to place it in the `tc_signpacks` folder, which can be found in your `.minecraft` folder. If `tc_signpacks` is missing, create it.
 
-Then you load up the game and, once in a world, place down a Sign block and begin looking through it for your custom signs. If they show up, then congratulations!
+Then you load up the game and, once in a world, place down a Sign block and begin looking through it for your custom signs. If they show up, then congratulations! If your signs do not appear, check your Minecraft log for any errors that may have occurred with your signs.
 
 **TIP:** You can hot reload all Sign Packs without having to restart Minecraft by pressing `F3 + ]`
