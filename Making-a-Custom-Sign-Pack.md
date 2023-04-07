@@ -18,14 +18,13 @@ To get started, you will need to make a .ZIP folder for your Sign Pack's files t
 
 Make a working folder somewhere on your computer. Inside this folder, make a folder for each shape of sign you want to add. Also make an empty `signs.json` file. It'll be necessary for Phase Two.
 
-**Available Types:**
+**Default Types:**
 * `circle`
 * `diamond`
 * `misc`
 * `rectangle`
 * `square`
 * `triangle`
-* `custom`
 
 An example Sign Pack would be laid out like this:
 
@@ -61,14 +60,21 @@ For the sake of ease, we'll explain how the `signs.json` file works in parts.
 	"pack_id": "a7823a4d-6634-47c8-bdb5-5f39acb52a87",
 	"types": 
 	{
-		"custom": "Custom Type"
+		"state": "US State Signs"
 	},
 ```
-* `name` is what your Sign Pack will be called. This variable will be shown in-game.
-* `author` is pretty self-explanatory.
-* `pack_id` is a randomly generated UUID. You can use the UUID generator [we linked above](https://github.com/RavenholmZombie/trafficcontrol/wiki/Making-a-Custom-Sign-Pack#introduction) to create a UUID.
-   * NOTE: It is recommended that `pack_id` be given a new UUID for each update you make to your Sign Pack.
-* `types` is a list of custom sign types you want your pack to use.
+
+| Property | Required | Data Type | Default Value | Notes |
+| -------- | :------: | --------- | ------------- | ----- |
+| `name`   | Yes      | string    |               | What your Sign Pack will be called. This variable will be shown in-game. |
+| `pack_id` | Yes     | string (must be UUID) |   | Randomly generated UUID. You can use the UUID generator [we linked above](https://github.com/RavenholmZombie/trafficcontrol/wiki/Making-a-Custom-Sign-Pack#introduction) to create a UUID. <br /> * NOTE: It is recommended that `pack_id` be given a new UUID for each update you make to your Sign Pack. |
+| `signs`  | Yes      | array of objects (see part 2) |     | This is where all of your sign data will be placed |
+| `author` | No       | string    | *None*        |       |
+| `types`    | No       | object (see below) | *No custom types will be loaded* | List of custom sign types you want your pack to use. |
+
+**`types` Object Information**
+
+This is a key/value list of properties where the key is the type used in your sign objects (see below) and the value is the friendly name to be shown in game.
 
 **Part 2 - Defining your Signs**
 ```
@@ -77,8 +83,13 @@ For the sake of ease, we'll explain how the `signs.json` file works in parts.
 		{
 			"id": "0322a20d-b2df-45d3-b43a-c753273aa8ab",
 			"name": "WI Sign",
-			"type": "custom",
+			"type": "state",
 			"front": "Pixel Wisconsin Route Shield.png",
+			"back": "wiback.png",
+                        "variant": "2",
+                        "tooltip": "WI Highway Route Sign",
+                        "note": "Use this sign at regular intervals and after major intersections to indicate route",
+                        "halfheight": true,
 			"textlines":
 			[
 				{
@@ -97,11 +108,19 @@ For the sake of ease, we'll explain how the `signs.json` file works in parts.
 		},
 
 ```
-* `id` is the UUID for this particular Sign. Again, use a randomly generated UUID for this.
-* `name` is the name of your sign. This is what will be presented in-game.
-* `type` refers to the shape of this sign. [See above for available shapes.](https://github.com/RavenholmZombie/trafficcontrol/wiki/Making-a-Custom-Sign-Pack#phase-one---file-structure).
-* `front` refers to the texture name for this sign.
-* `textlines` is a function that handles how custom text will be rendered on this sign in-game.
+
+| Property | Required | Data Type | Default Value | Notes |
+| -------- | :------: | --------- | ------------- | ----- |
+| `id`     | Yes      | string (must be UUID) |   | UUID for this particular Sign. Again, use a randomly generated UUID for this. |
+| `name`   | Yes      | string    |               | Name of your sign. This is what will be presented in-game. |
+| `type`   | Yes      | string    |               | Refers to the shape of this sign. [See above for default shapes](https://github.com/RavenholmZombie/trafficcontrol/wiki/Making-a-Custom-Sign-Pack#phase-one---file-structure) or use one defined in your `types` object above |
+| `front`  | Yes      | string    |               | Refers to the texture name for the *front* of this sign. |
+| `back`   | No       | string    | `back.png`    | Refers to the texture name for the *back* of this sign. |
+| `variant` | No      | string (must be number) | *None* | ***DEPRECATED!*** Provides legacy support for existing worlds. **DO NOT** use this for new signpacks. Only utilize this property if you modified Traffic Control's `signs.json` file prior to the v1.0.0 update and you don't want to break existing worlds. |
+| `tooltip` | No      | string    | *None*        | Text to be displayed when the mouse hovers over the sign in the selector in game |
+| `note`   | No       | string    | *None*        | Text to be displayed below the sign in the sign GUI |
+| `halfHeight` | No   | boolean   | `false`       | If true, only renders the lower half of the pole for the sign |
+| `textLines` | No    | array of object (see below) | *None* | Defines where editable text fields are on the sign for players |
 
 **Each custom sign in your pack will need to have its own dedicated block in `signs.json`**
 
