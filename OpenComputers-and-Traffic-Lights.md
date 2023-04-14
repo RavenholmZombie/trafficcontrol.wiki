@@ -1,4 +1,4 @@
-As of Traffic Control v.1.0.0, 4 new OpenComputers cards are available when you have OpenComputers installed. The purpose of these cards is to control traffic lights remotely and without the need of a traffic light control box. These cards are the `Traffic Control Cards` with Tiers 1-3 as well as a Creative card.
+As of Traffic Control 1.0.0, four new OpenComputers cards are available when you have OpenComputers installed. The purpose of these cards is to control traffic lights remotely and without the need of a traffic light control box. These cards are the `Traffic Control Cards` with Tiers 1-3 as well as a Creative card.
 
 # Tier Limits
 Each tier has a limit on how many traffic light frames you can load onto a card. By default, these limits are:
