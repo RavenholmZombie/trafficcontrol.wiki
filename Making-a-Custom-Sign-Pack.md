@@ -1,4 +1,4 @@
-**NOTE:** This page is still under construction and its contents may change at any time.
+**NOTE:** This page is still under construction and its contents may change at any time as we finalize features for v1.0.0 of Traffic Control.
 
 ***
 ## Introduction
