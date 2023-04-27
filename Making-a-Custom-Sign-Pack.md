@@ -119,7 +119,7 @@ This is a key/value list of properties where the key is the type used in your si
 | `variant` | No      | string (must be number) | *None* | ***DEPRECATED!*** Provides legacy support for existing worlds. **DO NOT** use this for new signpacks. Only utilize this property if you modified Traffic Control's `signs.json` file prior to the v1.0.0 update and you don't want to break existing worlds. |
 | `tooltip` | No      | string    | *None*        | Text to be displayed when the mouse hovers over the sign in the selector in game |
 | `note`   | No       | string    | *None*        | Text to be displayed below the sign in the sign GUI |
-| `halfHeight` | No   | boolean   | `false`       | If true, only renders the lower half of the pole for the sign |
+| `halfheight` | No   | boolean   | `false`       | If true, only renders the lower half of the pole for the sign |
 | `textLines` | No    | array of object (see below) | *None* | Defines where editable text fields are on the sign for players |
 
 **`textLines` Object Information**
